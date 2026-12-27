@@ -54,7 +54,7 @@
 		<text id="Basic_Achievement_Spentchips" name="Generös Försäljare" />
 		<text id="Basic_Achievement_Spentchips_copy" name="Förbrukat belopp Fashiondollar" />
 		<text id="Basic_Achievement_Spentgold" name="Gyllene Affär" />
-		<text id="Basic_Achievement_Spentgold_copy" name="Spenderade Guld Knappar" />
+		<text id="Basic_Achievement_Spentgold_copy" name="Spenderade Guldknappar" />
 		<text id="Basic_Achievement_Stolenproducts" name="Småskalig Tjuv Motell" />
 		<text id="Basic_Achievement_Stolenproducts_copy" name="Antal Stulna Varor" />
 		<text id="Basic_Achievement_Wheeloffortune" name="Snurrande Nål" />
@@ -142,7 +142,7 @@ Välj en annan!" />
 		<text id="alerts_staff_fire_title" name="Avskeda kassören?" />
 		<text id="alerts_staff_hire_copy" name="Vill du anställa en ny kassör?" />
 		<text id="alerts_staff_hire_title" name="Ny kassör" />
-		<text id="alerts_versioncheck_copy" name="Var god och uppdatera sidan för att ladda den nyaste versionen." />
+		<text id="alerts_versioncheck_copy" name="Vänligen uppdatera sidan för att ladda den nyaste versionen." />
 		<text id="alerts_versioncheck_title" name="Gammal version!" />
 	</alerts>
 	<cloth>
@@ -240,7 +240,7 @@ Välj en annan!" />
 		<text id="achievement_rang" name="Rank {0}/{1}" />
 		<text id="comingsoon" name="*Kommer snart*" />
 		<text id="currency_cash" name="Fashiondollar" />
-		<text id="currency_gold" name="Guld knappar" />
+		<text id="currency_gold" name="Guldknappar" />
 		<text id="currency_gold_single" name="Guld Knapp" />
 		<text id="factorytyp_accessories" name="Tillbehör" />
 		<text id="factorytyp_clothes" name="Kläder" />
@@ -388,7 +388,7 @@ Välj en annan!" />
 		<text id="dialogs_counterclick_btndonate" name="Donera" />
 		<text id="dialogs_counterclick_copy" name="Följande varor finns på denna hylla." />
 		<text id="dialogs_counterclick_title" name="hyllor" />
-		<text id="dialogs_customclothbuy_copy" name="Vill du permanent lägga till {0} för {1} Guld Knappar?" />
+		<text id="dialogs_customclothbuy_copy" name="Vill du permanent lägga till {0} för {1} Guldknappar?" />
 		<text id="dialogs_customclothbuy_title" name="Köp mönster!" />
 		<text id="dialogs_customclothhelp_copy" name="Här kan du skapa och producera dina egna kläder!
 Välj form och färg!
@@ -467,7 +467,7 @@ Du kan göra det {0} gånger till idag." />
 		<text id="dialogs_mastery_title" name="En ny etikett!" />
 		<text id="dialogs_noreward_copy" name="En annan spelare var snabbare än dig!" />
 		<text id="dialogs_noreward_title" name="Förlåt!" />
-		<text id="dialogs_payment_copy" name="Köp här Fashiondollar/Guld Knappar." />
+		<text id="dialogs_payment_copy" name="Köp här Fashiondollar/Guldknappar." />
 		<text id="dialogs_payment_title" name="Betalningsbutik" />
 		<text id="dialogs_perfectpants_copy" name="Du har producerat {0} perfekta idag!\nGe dina vänner de producerade överskottet!" />
 		<text id="dialogs_perfectpants_title" name="Perfekt!" />
@@ -529,9 +529,9 @@ Klicka på länken i ditt välkommen tillbaka e-post för att kunna få dem." />
 		<text id="error_advertisement_nomoney" name="Du har inte tillräckligt med Guldknappar/Modedollars för att ta del i denna reklamkampanj!" />
 		<text id="error_avatar_12" name="Namnet är redan upptaget." />
 		<text id="error_avatar_15" name="Denna användare har redan en karaktär." />
-		<text id="error_avatar_genderempty" name="Var god och välj en karaktär!" />
+		<text id="error_avatar_genderempty" name="Vänligen välj en karaktär!" />
 		<text id="error_avatar_nameinvalide" name="Ditt användarnamn får inte vara tomt eller innehålla specialtecken" />
-		<text id="error_avatar_standardname" name="Var god och ange ett användarnamn." />
+		<text id="error_avatar_standardname" name="Vänligen ange ett användarnamn." />
 		<text id="error_boost_nomoney" name="Du har inte råd med denna Förstärkare." />
 		<text id="error_cancleproduction_36" name="Hyllan är inte framkomlig! Vänligen omorganisera några föremål." />
 		<text id="error_changepassword_0" name="Lösenordet blev ändrat!" />
@@ -553,12 +553,12 @@ Klicka på länken i ditt välkommen tillbaka e-post för att kunna få dem." />
 		<text id="error_coop_91" name="Max. antal deltagare för denna Co-Op har blivit uppnådd." />
 		<text id="error_coop_92" name="Denna Co-Op ar redan gjord!" />
 		<text id="error_coop_93" name="Du har redan startat ett Co-Op idag! Du kan starta en ny imorgon!" />
-		<text id="error_coop_nomoney" name="Du har inte tillräckligt med Guld Knappar för att utöka denna Co-Op." />
+		<text id="error_coop_nomoney" name="Du har inte tillräckligt med Guldknappar för att utöka denna Co-Op." />
 		<text id="error_coop_title" name="CO-OP" />
-		<text id="error_customclothbuy_nomoney" name="Du har inte tillräckligt med Guld Knappar för att köpa detta mönster!" />
+		<text id="error_customclothbuy_nomoney" name="Du har inte tillräckligt med Guldknappar för att köpa detta mönster!" />
 		<text id="error_customclothproduce_nomoney" name="Du har inte tillräckligt med Fashiondollar för att producera detta mönster!" />
-		<text id="error_customclothunlock_nomoney" name="Du har inte tillräckligt med Fashiondollar eller Guld Knappar för att låsa upp detta föremål!" />
-		<text id="error_customize_nomoney" name="Du har inte tillräckligt med Guld Knappar för att ändra din avatar." />
+		<text id="error_customclothunlock_nomoney" name="Du har inte tillräckligt med Fashiondollar eller Guldknappar för att låsa upp detta föremål!" />
+		<text id="error_customize_nomoney" name="Du har inte tillräckligt med Guldknappar för att ändra din avatar." />
 		<text id="error_custom_nameinvalide" name="Du har inte tillåtelse att använda {0}!" />
 		<text id="error_deliverinfo_33" name="-DEBUG: Ännu har inte dina varor producerats" />
 		<text id="error_deliverinfo_35" name="-DEBUG: Arbetaren har inte producerat någonting-" />
@@ -583,19 +583,19 @@ Klicka på länken i ditt välkommen tillbaka e-post för att kunna få dem." />
 		<text id="error_editmode_54" name="-DEBUG: Just nu kan du inte köpa denna uppgradering-" />
 		<text id="error_editmode_55" name="-DEBUG: Skyltdockan kan inte säljas/lagras-" />
 		<text id="error_editmode_nomoney" name="Du har inte råd med detta föremål." />
-		<text id="error_editmode_removeMannequin" name="Du kan inte sälja skyltdockan så länge som den har kläder på sig." />
-		<text id="error_editmode_removeminCashdesk" name="Du behöver minst en kassa så dina kunder kan betala för varorna." />
-		<text id="error_editmode_removeminChangingroom" name="Du behöver minst ett omklädningsrum så att dina kunder kan prova dina varor." />
-		<text id="error_editmode_removeminCounter" name="Du behöver minst en hylla för att presentera dina varor." />
+		<text id="error_editmode_removeMannequin" name="Du kan inte sälja skyltdockan så länge den är påklädd." />
+		<text id="error_editmode_removeminCashdesk" name="Du behöver minst en kassa för att kunna sälja varorna." />
+		<text id="error_editmode_removeminChangingroom" name="Du behöver minst ett omklädningsrum för att kunderna ska kunna prova dina varor." />
+		<text id="error_editmode_removeminCounter" name="Du behöver minst en hylla för att förvara dina varor." />
 		<text id="error_editmode_removeminFactory" name="Du behöver minst en arbetare som producerar dina varor." />
 		<text id="error_editmode_removeminMannequin" name="Du behöver minst en skyltdocka, så du kan presentera dina varor på ett bra sätt." />
 		<text id="error_editmode_removenotallowedCounter" name="Det finns fortfarande kläder på denna hylla!" />
 		<text id="error_editmode_removenotallowedDoor" name="Du behöver en dörr! För att byta dörr, först drag en annan till din affär." />
 		<text id="error_editmode_removenotallowedFactory" name="Denna arbetare producerar fortfarande!" />
 		<text id="error_editmode_title" name="Fel vid omdekoreringen" />
-		<text id="error_fashiongame_1" name="Vi klarar inte av att ladda din affär. Var god och kontakta Cappuccino Studios-Support." />
+		<text id="error_fashiongame_1" name="Vi klarar inte av att ladda din affär. Vänligen gå till Cappuccinos Discord-server." />
 		<text id="error_fashiongame_title" name="Dumt misstag" />
-		<text id="error_forgotpassword_101" name="Du har blockerat mottagandet av e-post. Var god kontakta supporten" />
+		<text id="error_forgotpassword_101" name="Du har blockerat mottagandet av e-post. Vänligen kontakta supporten" />
 		<text id="error_fullscreen_copy" name="Helskärmsläget är inte möjligt." />
 		<text id="error_fullscreen_title" name="Helskärmsläge" />
 		<text id="error_gift_20" name="Det finns ingen plats på detta ställ för gåvan." />
@@ -603,19 +603,19 @@ Klicka på länken i ditt välkommen tillbaka e-post för att kunna få dem." />
 		<text id="error_gift_37" name="Det finns inget utrymme på detta ställ för gåvan." />
 		<text id="error_gift_nomoney" name="Du har inte tillräckligt med Guldknappar för att kunna använda fler presenter!" />
 		<text id="error_gift_title" name="Gåvor" />
-		<text id="error_instantdesign_34" name="- DEBUG: Dagliga Gränsen nådd -" />
-		<text id="error_instantdesign_nomoney" name="Just nu har du inte tillräckligt med Guld Knappar för att kunna byta stil på din skyltdocka." />
+		<text id="error_instantdesign_34" name="- DEBUG: Dagliga gränsen uppnådd -" />
+		<text id="error_instantdesign_nomoney" name="Just nu har du inte tillräckligt med Guldknappar för att kunna byta stil på din skyltdocka." />
 		<text id="error_instantdesign_nomoreinstant" name="Du kan tidigt klä dina skyltdockor, men endast ett fåtal gånger. Imorgon kan du klä om dem igen." />
 		<text id="error_instantdesign_title" name="Skomonter" />
-		<text id="error_instantwork_nomoney" name="Just nu har du inte tillräckligt med Guld Knappar för att avsluta produktionen." />
-		<text id="error_invitefriend_11" name="Denna spelare är inte på nätet just nu. Var god försök igen senare1" />
+		<text id="error_instantwork_nomoney" name="Just nu har du inte tillräckligt med Guldknappar för att avsluta produktionen." />
+		<text id="error_invitefriend_11" name="Denna spelare är inte på nätet just nu. Vänligen försök igen senare1" />
 		<text id="error_invitefriend_13" name="Din vän är redan registrerad på Fashion!" />
 		<text id="error_invitefriend_14" name="Denna e-postadress är ogiltig." />
 		<text id="error_invitefriend_70" name="Du har nått din gräns för möjliga vänner!" />
 		<text id="error_invitefriend_71" name="Spelaren kan inte ha fler vänner!" />
 		<text id="error_invitefriend_title" name="Inbjudan felade" />
 		<text id="error_job_2" name="Utstämplingstid nu! För tillfället har du jobbat tillräckligt." />
-		<text id="error_join_20" name="Denna affär är full. Var god och prova igen senare." />
+		<text id="error_join_20" name="Denna affär är full. Vänligen prova igen senare." />
 		<text id="error_join_21" name="-DEBUG: Redan i affären-" />
 		<text id="error_join_22" name="-DEBUG: Affären är okänd-" />
 		<text id="error_join_title" name="Gå in i Affären" />
@@ -625,7 +625,7 @@ Klicka på länken i ditt välkommen tillbaka e-post för att kunna få dem." />
 		<text id="error_login_13" name="Denna Användare är redan inloggad." />
 		<text id="error_login_14" name="Fel lösenord eller användarnamn!" />
 		<text id="error_login_15" name="Du har redan loggat in" />
-		<text id="error_login_16" name="Din avatar är bristfällig. Var god och kontakta support." />
+		<text id="error_login_16" name="Din avatar är bristfällig. Vänligen kontakta support." />
 		<text id="error_lostpassword_101" name="Du har blockerat att ta emot e-post. Klicka på ok för att tillåta att ta emot e-post." />
 		<text id="error_lostpassword_11" name="Det finns ingen användare som är registrerad på denna adress!" />
 		<text id="error_marketplace_3" name="You have to reach level 3 to visit the Arcade." />
@@ -636,12 +636,12 @@ Klicka på länken i ditt välkommen tillbaka e-post för att kunna få dem." />
 		<text id="error_nomoney_copy" name="Förlåt, du har ännu inte råd med den." />
 		<text id="error_nomoney_guest_copy" name="Har du slut pengar?\nRegistrera dig och du kommer att tjäna {0} Fashiondollar!" />
 		<text id="error_nomoney_title" name="Brist på pengar" />
-		<text id="error_npchire_nomoney" name="Du har inte tillräckligt med Guld Knappar för att anställa en ny kassör." />
+		<text id="error_npchire_nomoney" name="Du har inte tillräckligt med Guldknappar för att anställa en ny kassör." />
 		<text id="error_patternshop_44" name="Du har redan köpt detta mönster." />
 		<text id="error_patternshop_5" name="-DEBUG: WOD unknown-" />
 		<text id="error_patternshop_nomoney" name="Du har inte råd med det nya mönstret." />
 		<text id="error_patternshop_title" name="Mönsterproblem" />
-		<text id="error_police_nomoney" name="Du har inte tillräckligt med Guld Knappar för att hyra Säkerhetsvakten." />
+		<text id="error_police_nomoney" name="Du har inte tillräckligt med Guldknappar för att hyra Säkerhetsvakten." />
 		<text id="error_register_10" name="Lösenordet är för kort." />
 		<text id="error_register_102" name="E-post adressen du har angett är inte giltig." />
 		<text id="error_register_13" name="Det finns redan en registrerad användare med denna adress!" />
@@ -653,7 +653,7 @@ Klart!" />
 		<text id="error_register_emailinvalide" name="E-postadressen får inte vara tom eller innehålla specialtecken." />
 		<text id="error_register_passwordinvalide" name="Ditt lösenord får inte vara tomt eller innehålla specialtecken." />
 		<text id="error_register_title" name="Registreringsmisstag" />
-		<text id="error_repair_36" name="-DEBUG: Arbetaren är inte nåbar-" />
+		<text id="error_repair_36" name="-DEBUG: Arbetaren kan inte nås-" />
 		<text id="error_repair_48" name="-DEBUG: Arbetare är inte 100% motiverad-" />
 		<text id="error_repair_nomoney" name="Du har inte tillräckligt med Fashiondollar för att betala bonuslönen." />
 		<text id="error_repair_title" name="Laga" />
@@ -742,7 +742,7 @@ Vänligen kontakta support@Cappuccinostudios.com om du har ytterligare frågor e
 
 Ha kul!&lt;br /&gt;&lt;br /&gt;
 Ditt team på&lt;br /&gt;Cappuccinostudios.com" />
-			<text id="mail_registration" name="Hejsan,&lt;br /&gt;&lt;br /&gt;Tack för din registrering och välkommen till &quot;Cappuccino Fashion&quot;.&lt;br /&gt;&lt;br /&gt;Du kan alltid logga in med följande data:&lt;br /&gt;E-post: %s&lt;br /&gt;Lösenord: %s&lt;br /&gt;&lt;br /&gt;Med denna länk kommer du direkt till:&lt;br /&gt;http://www.Cappuccinostudios.com/fashion/&lt;br /&gt;&lt;br /&gt;Var god och kontakta support@Cappuccinostudios.com om du har några frågor eller problem.&lt;br /&gt;&lt;br /&gt;Ha kul!&lt;br /&gt;&lt;br /&gt;Ditt team på&lt;br /&gt;Cappuccinostudios.com" />
+			<text id="mail_registration" name="Hejsan,&lt;br /&gt;&lt;br /&gt;Tack för din registrering och välkommen till &quot;Cappuccino Fashion&quot;.&lt;br /&gt;&lt;br /&gt;Du kan alltid logga in med följande data:&lt;br /&gt;E-post: %s&lt;br /&gt;Lösenord: %s&lt;br /&gt;&lt;br /&gt;Med denna länk kommer du direkt till:&lt;br /&gt;http://www.Cappuccinostudios.com/fashion/&lt;br /&gt;&lt;br /&gt;Vänligen kontakta support@Cappuccinostudios.com om du har några frågor eller problem.&lt;br /&gt;&lt;br /&gt;Ha kul!&lt;br /&gt;&lt;br /&gt;Ditt team på&lt;br /&gt;Cappuccinostudios.com" />
 		</mail>
 		<misc>
 			<text id="marketplace" name="Cappuccino Arkader" />
@@ -753,12 +753,12 @@ Ditt team på&lt;br /&gt;Cappuccinostudios.com" />
 		<text id="server_msg_title" name="Server Meddelande" />
 	</server_msg>
 	<std_buttons>
-		<text id="btn_addcurrency" name="Köp Fashiondollar/Guld Knappar" />
-		<text id="btn_payment" name="Köp Fashiondollar/Guld Knappar" />
+		<text id="btn_addcurrency" name="Köp Fashiondollar/Guldknappar" />
+		<text id="btn_payment" name="Köp Fashiondollar/Guldknappar" />
 		<text id="btn_policeman" name="Säkerhetsvakt" />
 		<text id="btn_register" name="Registrera" />
 		<text id="btn_superrewardChips" name="Tjäna Fashiondollar" />
-		<text id="btn_superrewardGold" name="Tjäna Guld Knappar" />
+		<text id="btn_superrewardGold" name="Tjäna Guldknappar" />
 	</std_buttons>
 	<tooltips>
 		<text id="tooltip_Basic_Factory_Basicaccessoire" name="Guldsmed" />
@@ -778,7 +778,7 @@ Ditt team på&lt;br /&gt;Cappuccinostudios.com" />
 		<text id="tooltip_factory_readytoserv_amount" name="Kvantitet: {0}" />
 		<text id="tooltip_factory_wear" name="Motivation: {0}%" />
 		<text id="tooltip_FashionActionPanel_btn_achievements" name="Resultat" />
-		<text id="tooltip_FashionActionPanel_btn_addcurrency" name="Lägg till Guld Knappar/\nFashiondollar" />
+		<text id="tooltip_FashionActionPanel_btn_addcurrency" name="Lägg till Guldknappar/\nFashiondollar" />
 		<text id="tooltip_FashionActionPanel_btn_advertisement" name="Reklam" />
 		<text id="tooltip_FashionActionPanel_btn_advertisementlocked" name="från nivå och framåt {0} kan du göra reklam" />
 		<text id="tooltip_FashionActionPanel_btn_booster" name="Förstärkare" />
@@ -874,7 +874,7 @@ Tryck för mer detaljer" />
 		<text id="tooltip_FashionOptionPanel_btn_help" name="Hjälp" />
 		<text id="tooltip_FashionOptionPanel_btn_logout" name="Logga ut" />
 		<text id="tooltip_FashionOptionPanel_btn_music" name="Musik på/av" />
-		<text id="tooltip_FashionOptionPanel_btn_news" name="GGS Forum" />
+		<text id="tooltip_FashionOptionPanel_btn_news" name="Forum" />
 		<text id="tooltip_FashionOptionPanel_btn_options" name="Alternativ" />
 		<text id="tooltip_FashionOptionPanel_btn_register" name="Registrera" />
 		<text id="tooltip_FashionOptionPanel_btn_soundeffect" name="Ljud på/av" />
@@ -889,7 +889,7 @@ Tryck för mer detaljer" />
 		<text id="tooltip_FashionSocialPanel_btn_buddiesinshop" name="Deltagande spelare" />
 		<text id="tooltip_FashionSocialPanel_btn_chat" name="Chatta" />
 		<text id="tooltip_FashionSocialPanel_btn_findbuddies" name="Bjud in vänner" />
-		<text id="tooltip_FashionUserStatePanel_btn_addcurrency" name="Lägg till Fashoindollar/Guld Knappar" />
+		<text id="tooltip_FashionUserStatePanel_btn_addcurrency" name="Lägg till Fashoindollar/Guldknappar" />
 		<text id="tooltip_FashionUserStatePanel_jobs" name="Antal handlingar" />
 		<text id="tooltip_FashionUserStatePanel_xp" name="{0} XP till nästa nivå" />
 		<text id="tooltip_Fashion_btnclose" name="Stäng" />
@@ -918,21 +918,21 @@ Klicka på sömmerskan." />
 		<text id="tut_mannequinaccept_copy" name="Nyfiken på se dina kunders reaktioner? Klicka på Acceptera för att se vilken rakning du fick." />
 		<text id="tut_mannequincategory_copy" name="Beroende på vilken typ av docka du vill klä kan du bara använda vissa kläder. Du kan klä ett Torso endast med tops. Klicka på klädernas ikon för att se urvalet." />
 		<text id="tut_mannequinclose_copy" name="Det ser bra ut! Klicka på stäng knappen för att gå tillbaka till din affär." />
-		<text id="tut_mannequinclothes_copy" name="Du säljer endast blå polotröjor. Var god och klicka på fashion dockan för att klä den." />
+		<text id="tut_mannequinclothes_copy" name="Du säljer endast blå polotröjor. Vänligen klicka på fashion dockan för att klä den." />
 		<text id="tut_openproducebook_copy" name="Du har köpt mönstret. Byt tillbaka till Produktion Boken för att se vilka varor du kan tillverka." />
 		<text id="tut_preparesteps_copy" name="Klicka nu på sömmerskan för att ge henne instruktioner för produktionen." />
-		<text id="tut_producefactory_copy" name="Med Guld Knappar kan du färdigställa dina varor på en gång. För att färdigställa dem nu, var god och klicka på sömmerskan." />
+		<text id="tut_producefactory_copy" name="Med Guldknappar kan du färdigställa dina varor på en gång. För att färdigställa dem nu, Vänligen klicka på sömmerskan." />
 		<text id="tut_produce_copy" name="Nu kan du starta med produktionen." />
-		<text id="tut_readyfactory_copy" name="Du måste lägga dina varor på hyllor så att kunderna kan köpa dem. Var god och klicka på en arbetare med producerade varor..." />
-		<text id="tut_start_copy" name="Välkommen till din affär, {0}!\nDetta är en snabb tutorial som kommer hjälpa dig att hitta i fashionvärlden." />
-		<text id="tut_title" name="Tutorial!" />
+		<text id="tut_readyfactory_copy" name="Du måste lägga dina varor på hyllor så att kunderna kan köpa dem. Vänligen klicka på en arbetare med producerade varor..." />
+		<text id="tut_start_copy" name="Välkommen till din affär, {0}!\nDetta är en snabb guide som kommer hjälpa dig att hitta i modevärlden." />
+		<text id="tut_title" name="Guide!" />
 	</tutorial>
 	<generic_flash>
 		<alert>
 			<text id="generic_alert_bug" name="Fel" />
-			<text id="generic_alert_connection_failed_copy" name="Underhållande pågår. Var god försök senare!" />
+			<text id="generic_alert_connection_failed_copy" name="Underhållsarbete pågår. Vänligen försök senare!" />
 			<text id="generic_alert_connection_failed_title" name="Underhåll!" />
-			<text id="generic_alert_connection_lost_copy" name="Anslutningen misslyckades. Var god försök igen." />
+			<text id="generic_alert_connection_lost_copy" name="Anslutningen misslyckades. Vänligen försök igen." />
 			<text id="generic_alert_connection_lost_description" name="Vi utför underhållsarbete för tillfället, vilket är nödvändigt då och då. För att utföra uppdateringar eller lägga till nya funktioner eller korrigera misstag. &lt;br&gt;&lt;br&gt;
 Vi arbetar så fort vi kan så att du ska kunna spela igen så snart som möjligt." />
 			<text id="generic_alert_connection_lost_promo" name="Varför inte testa ett av våra andra spel under tiden?" />
@@ -940,16 +940,16 @@ Vi arbetar så fort vi kan så att du ska kunna spela igen så snart som möjlig
 			<text id="generic_alert_connection_lost_title" name="Anslutning förlorad!" />
 			<text id="generic_alert_error" name="Error" />
 			<text id="generic_alert_information" name="Varning" />
-			<text id="generic_alert_loggedout_copy" name="Du har loggat ut. Glöm dock inte: Varje dag finns det en login-bonus åt dig!" />
+			<text id="generic_alert_loggedout_copy" name="Du har loggat ut. Glöm inte att varje dag har en login-bonus!" />
 			<text id="generic_alert_loggedout_title" name="Ses senare!" />
 			<text id="generic_alert_warning" name="Varning" />
 			<text id="generic_alert_watchout" name="Var uppmärksam!" />
 			<text id="generic_invalid_email_provider" name="En e-postadress från den här leverantören är inte tillåten!" />
-			<text id="generic_js_alert_firstsessiontracking_loading" name="Din uppkoppling till internet tycks vara långsam för tillfället. Var god försök senare!" />
+			<text id="generic_js_alert_firstsessiontracking_loading" name="Din uppkoppling till internet tycks vara långsam för tillfället. Vänligen försök senare!" />
 			<text id="generic_js_alert_firstsessiontracking_registered" name="Var tycker du om spelet, och vad kan förbättras? Låt oss veta om dina åsikter genom Cappuccino Forum, eller Gruppen!" />
 			<text id="generic_js_alert_firstsessiontracking_unregistered" name="Varning: Dina framsteg sparas bara om du registrerar dig!" />
 			<text id="generic_register_error_invalidemail" name="Angiven mail-adress inkorrekt." />
-			<text id="generic_report_muted_chattry" name="Du kan inte använda chat-funktionen på grund av blockering." />
+			<text id="generic_report_muted_chattry" name="Du kan inte använda chat-funktionen eftersom du är blockad." />
 		</alert>
 		<button>
 			<text id="generic_btn_accept" name="Acceptera" />
@@ -974,54 +974,54 @@ Vi arbetar så fort vi kan så att du ska kunna spela igen så snart som möjlig
 			<text id="generic_btn_yes" name="Ja" />
 		</button>
 		<chat>
-			<text id="generic_chat_writeable" name="Du måste registrera dig och nå nivå 1 för att få använda chat-funktionen." />
+			<text id="generic_chat_writeable" name="Du måste registrera dig och nå nivå 1 för att använda chat-funktionen." />
 		</chat>
 		<common>
 			<text id="generic_admin" name="Administratör" />
-			<text id="generic_animation" name="Show animations" />
+			<text id="generic_animation" name="Visa animationer" />
 			<text id="generic_bugreport" name="Rapportera fel" />
 			<text id="generic_changePass" name="Ändra lösenord" />
-			<text id="generic_comma" name="kr," />
+			<text id="generic_comma" name="," />
 			<text id="generic_conningsoon" name="*Kommer snart*" />
 			<text id="generic_date" name="Datum" />
-			<text id="generic_day" name="Dag" />
+			<text id="generic_day" name="dag" />
 			<text id="generic_dayformat" name="{0}.{1}" />
-			<text id="generic_days" name="Dagar" />
-			<text id="generic_day_short" name="T" />
+			<text id="generic_days" name="dygn" />
+			<text id="generic_day_short" name="d" />
 			<text id="generic_decimalseparator" name="," />
 			<text id="generic_email" name="E-post" />
 			<text id="generic_faq" name="Vanliga frågor" />
 			<text id="generic_forum" name="Forum" />
 			<text id="generic_friend" name="Vän" />
 			<text id="generic_friends" name="Vänner" />
-			<text id="generic_general" name="General settings" />
+			<text id="generic_general" name="Allmänt" />
 			<text id="generic_ggs" name="Cappuccino Studios" />
 			<text id="generic_group" name="Grupp" />
 			<text id="generic_guest" name="Gäst" />
 			<text id="generic_help" name="Hjälp" />
-			<text id="generic_high" name="High" />
-			<text id="generic_hour" name="Timme" />
-			<text id="generic_hours" name="Timmar" />
-			<text id="generic_hour_short" name="Hr" />
+			<text id="generic_high" name="Hög" />
+			<text id="generic_hour" name="timme" />
+			<text id="generic_hours" name="timmar" />
+			<text id="generic_hour_short" name="h" />
 			<text id="generic_limited" name="Begränsat" />
 			<text id="generic_logout" name="Logga ut" />
-			<text id="generic_low" name="Low" />
-			<text id="generic_medium" name="Medium" />
-			<text id="generic_minute" name="Minut" />
-			<text id="generic_minutes" name="Minuter" />
-			<text id="generic_minute_short" name="Min" />
+			<text id="generic_low" name="Låg" />
+			<text id="generic_medium" name="Medel" />
+			<text id="generic_minute" name="minut" />
+			<text id="generic_minutes" name="minuter" />
+			<text id="generic_minute_short" name="min" />
 			<text id="generic_moderator" name="Mod" />
 			<text id="generic_music" name="Musik på/av" />
 			<text id="generic_name" name="Namn" />
 			<text id="generic_news" name="Nyheter" />
 			<text id="generic_options" name="Inställningar" />
-			<text id="generic_quality" name="Quality" />
+			<text id="generic_quality" name="Bildkvalitet" />
 			<text id="generic_register" name="Spara och registrera" />
-			<text id="generic_second" name="Sekund" />
-			<text id="generic_seconds" name="Sekunder" />
-			<text id="generic_second_short" name="Sek" />
+			<text id="generic_second" name="sekund" />
+			<text id="generic_seconds" name="sekunder" />
+			<text id="generic_second_short" name="sek" />
 			<text id="generic_sound" name="Ljud på/av" />
-			<text id="generic_support" name="Support" />
+			<text id="generic_support" name="Discord" />
 			<text id="generic_today" name="Idag" />
 			<text id="generic_tomorrow" name="Idag" />
 			<text id="generic_tutorial" name="Tutorial" />
@@ -1035,38 +1035,38 @@ Vi arbetar så fort vi kan så att du ska kunna spela igen så snart som möjlig
 		</error>
 		<feeds id="" />
 		<friends>
-			<text id="generic_friends_add_copy" name="Vill du lägga till {0} som en vän?" />
+			<text id="generic_friends_add_copy" name="Vill du lägga till {0} som vän?" />
 			<text id="generic_friends_add_title" name="Vänförfrågan" />
 			<text id="generic_friends_buddy_btn_morefriends" name="Mer Vänner!" />
-			<text id="generic_friends_denied_copy" name="{0} har avböjt din förfrågan." />
-			<text id="generic_friends_denied_title" name="Förfrågan avböjd!" />
+			<text id="generic_friends_denied_copy" name="{0} har nekat din förfrågan." />
+			<text id="generic_friends_denied_title" name="Förfrågan nekad!" />
 			<text id="generic_friends_invite_badword_copy" name="Namnet du valde är inte tillåtet!" />
 			<text id="generic_friends_invite_badword_title" name="Se upp!" />
 			<text id="generic_friends_invite_error_copy" name="För att bjuda in vänner måste du först registrera dig." />
 			<text id="generic_friends_invite_error_title" name="Registrera först" />
 		</friends>
 		<fullscreen>
-			<text id="generic_fullscreen_error_copy" name="Fullskärm inte tillgängligt" />
+			<text id="generic_fullscreen_error_copy" name="Fullskärm är inte tillgängligt" />
 		</fullscreen>
 		<languages>
 			<text id="generic_language_cs" name="Tjeckiska" />
 			<text id="generic_language_da" name="Danska" />
 			<text id="generic_language_de" name="Tyska" />
-			<text id="generic_language_el" name="Grek" />
+			<text id="generic_language_el" name="Grekiska" />
 			<text id="generic_language_en" name="Engelska" />
 			<text id="generic_language_es" name="Spanska" />
 			<text id="generic_language_fi" name="Finska" />
 			<text id="generic_language_fr" name="Franska" />
 			<text id="generic_language_hu" name="Ungerska" />
-			<text id="generic_language_id" name="Indonesisk" />
+			<text id="generic_language_id" name="Indonesiska" />
 			<text id="generic_language_it" name="Italienska" />
 			<text id="generic_language_ja" name="Japanska" />
 			<text id="generic_language_ko" name="Koreanska" />
-			<text id="generic_language_nl" name="Holländska" />
+			<text id="generic_language_nl" name="Nederländska" />
 			<text id="generic_language_no" name="Norska" />
 			<text id="generic_language_pl" name="Polska" />
 			<text id="generic_language_pt" name="Portugisiska" />
-			<text id="generic_language_pt_BR" name="Brazilian" />
+			<text id="generic_language_pt_BR" name="Brazilianskt Portugisiska" />
 			<text id="generic_language_ru" name="Ryska" />
 			<text id="generic_language_sv" name="Svenska" />
 			<text id="generic_language_tr" name="Turkiska" />
@@ -1074,16 +1074,16 @@ Vi arbetar så fort vi kan så att du ska kunna spela igen så snart som möjlig
 			<text id="generic_language_zh_TW" name="Kinesiska (traditionell)" />
 		</languages>
 		<login>
-			<text id="generic_login_banned" name="Ditt konto är avstängt! Var god kontakta supporten!" />
+			<text id="generic_login_banned" name="Ditt konto är avstängt! Vänligen gå till Cappuccinos Discord-server!" />
 			<text id="generic_login_banned_2" name="Ditt konto har avaktiverats!
 
 Avaktivering till: {0}
 
-Om du har några frågor om avaktiveringen, var god kontakta supporten." />
+Om du har några frågor om avaktiveringen, vänligen gå till Cappuccinos Discord-server." />
 			<text id="generic_login_banned_3" name="Ditt konto har spärrats permanent.
 
-Om du har frågor om spärrandet, vänder du dig till supporten." />
-			<text id="generic_login_banned_permanent" name="permanent" />
+Om du har frågor om spärrandet, vänder du dig till Cappuccinos Discord-server." />
+			<text id="generic_login_banned_permanent" name="Permanent" />
 			<text id="generic_login_facebook" name="Inloggning via Facebook" />
 			<text id="generic_login_login" name="LOGGA IN" />
 			<text id="generic_login_loginname" name="Användarnamn/E-Mail" />
@@ -1096,18 +1096,18 @@ Om du har frågor om spärrandet, vänder du dig till supporten." />
 			<text id="generic_login_playnow" name="Låt oss spela!" />
 			<text id="generic_login_register" name="Registrera" />
 			<text id="generic_login_rememberpassword" name="Spara lösenord" />
-			<text id="generic_login_wronglogin" name="Användarnamn eller lösenord fel!" />
+			<text id="generic_login_wronglogin" name="Fel användarnamn eller lösenord!" />
 		</login>
 		<logout>
 			<text id="generic_logout_guest_copy" name="Registrera och spara dina poäng!" />
 			<text id="generic_logout_guest_title" name="Registrera" />
 		</logout>
 		<notification>
-			<text id="servershutdownpremonition_backin_copy" name="Om senast {0} kommer spelar åter att kunna nås." />
+			<text id="servershutdownpremonition_backin_copy" name="Om senast {0} kommer spelet bli tillgänglig igen." />
 			<text id="servershutdownpremonition_copy" name="Spelservern kommer att stänga ner om {0}. Logga ut eller anmäl dig för att säkra din poäng." />
-			<text id="servershutdownpremonition_registered_copy" name="Spelservern ligger nere i {0} på grund av underhållsarbeten." />
-			<text id="servershutdown_copy" name="Spelservera stängs nu ner. Om några minuter kan du logga in igen." />
-			<text id="welcomeback_copy" name="Trevligt att se dig igen! Här är något litet för att hjälpa dig komma igång på nytt!" />
+			<text id="servershutdownpremonition_registered_copy" name="Spelservern ligger nere i {0} på grund av underhållsarbete." />
+			<text id="servershutdown_copy" name="Spelservern stängs ner nu. Om några minuter kan du logga in igen." />
+			<text id="welcomeback_copy" name="Trevligt att se dig igen! Här är något litet för att hjälpa dig komma igång!" />
 			<text id="welcomeback_title" name="Du är tillbaka!" />
 		</notification>
 		<password>
@@ -1115,7 +1115,7 @@ Om du har frågor om spärrandet, vänder du dig till supporten." />
 			<text id="generic_change_password_copy_oldpass" name="Gammalt lösenord:" />
 			<text id="generic_change_password_copy_send" name="Ditt nya lösenord har skickats till dig." />
 			<text id="generic_change_password_error_failed" name="Fel gammalt lösenord." />
-			<text id="generic_change_password_error_success" name="Ditt lösenord har ändrats framgångsrikt!" />
+			<text id="generic_change_password_error_success" name="Ditt lösenord har ändrats!" />
 			<text id="generic_change_password_faild_copy" name="Ditt nya lösenord måste ha fler än två tecken och ditt gamla måste anges korrekt!" />
 			<text id="generic_change_password_faild_specialcharacters" name="Ditt lösenord får inte vara tomt eller innehålla specialtecken." />
 			<text id="generic_change_password_faild_title" name="Ange lösenord" />
@@ -1124,48 +1124,48 @@ Om du har frågor om spärrandet, vänder du dig till supporten." />
 			<text id="generic_guest_change_password_faild_title" name="Registrera först" />
 		</password>
 		<payment>
-			<text id="generic_payment_48hdiscount_button" name="Mer guld de första två dygnen" />
+			<text id="generic_payment_48hdiscount_button" name="Mer Guld de första två dygnen" />
 			<text id="generic_payment_48hdiscount_button_general" name="Mer {0}under de första två dygnen" />
 			<text id="generic_payment_48hdiscount_copy" name="Endast två dygn efter din registrering - Köp utvalda guldpaket och få {0} extra guld gratis!" />
 			<text id="generic_payment_48hdiscount_copy_1" name="Endast i två dygn efter din registrering - Köp guldpaket och få {0}% extra guld gratis!" />
 			<text id="generic_payment_48hdiscount_copy_1_general" name="Endast två dygn efter din registrering - Köp {0} paket och få {1} extra gratis!" />
-			<text id="generic_payment_48hdiscount_copy_general" name="Endast i 2 dygn efter din registrering - Köp utvalda {0} paket och få {1} extra gratis!" />
-			<text id="generic_payment_copy" name="Du skickas vidare till Paymentshop." />
-			<text id="generic_payment_discount_button" name="Nu {0} mer guld!" />
-			<text id="generic_payment_discount_copy" name="Köp guld nu och få en {0}% bonus!" />
+			<text id="generic_payment_48hdiscount_copy_general" name="Endast 2 dygn efter din registrering - Köp utvalda {0} paket och få {1} extra gratis!" />
+			<text id="generic_payment_copy" name="Du skickas vidare till Banken." />
+			<text id="generic_payment_discount_button" name="Nu {0} mer Guld!" />
+			<text id="generic_payment_discount_copy" name="Köp Guld nu och få en {0}% bonus!" />
 			<text id="generic_payment_discount_copy_general" name="Köp nu {0} och få {1} % bonus!" />
-			<text id="generic_payment_discount_general" name="Skaffa nu {0}% mer {1} för dina pengar!" />
+			<text id="generic_payment_discount_general" name="Skaffa {0}% mer {1} för dina pengar!" />
 			<text id="generic_payment_discount_generalshort" name="Få {0}% mer för pengarna!" />
 			<text id="generic_payment_discount_time" name="{0} kvar!" />
-			<text id="generic_payment_discount_title" name="Mer guld för pengarna!" />
-			<text id="generic_payment_newPrices" name="Från nu! Vi har sänkt priserna i vår Payment Shop! Dags att fynda!" />
-			<text id="generic_payment_title" name="Paymentshop" />
+			<text id="generic_payment_discount_title" name="Mer Guld för pengarna!" />
+			<text id="generic_payment_newPrices" name="Från och med nu har Banken sänkt priserna! Dags att fynda!" />
+			<text id="generic_payment_title" name="Banken" />
 		</payment>
 		<progressbar>
-			<text id="loading_text_1" name="Search for a tunnel through cyber space" />
-			<text id="loading_text_10" name="Distribute items in the world" />
-			<text id="loading_text_11" name="Draw graphics" />
-			<text id="loading_text_12" name="Color the buttons" />
-			<text id="loading_text_13" name="Hide easter eggs" />
-			<text id="loading_text_14" name="Look up user information" />
-			<text id="loading_text_15" name="Scare off bugs" />
-			<text id="loading_text_16" name="Feed the programmers" />
-			<text id="loading_text_17" name="Experiment with the client" />
-			<text id="loading_text_18" name="Turn the hour glass" />
-			<text id="loading_text_19" name="Cool the system" />
-			<text id="loading_text_2" name="Oil the cog wheels" />
-			<text id="loading_text_20" name="Be done soon" />
-			<text id="loading_text_3" name="Spin the hamster wheel" />
-			<text id="loading_text_4" name="Warm up the server" />
-			<text id="loading_text_5" name="Hope that everything goes well" />
-			<text id="loading_text_6" name="Call for the exterminator" />
-			<text id="loading_text_7" name="Calculate complicated algorithms" />
-			<text id="loading_text_8" name="Calibrate flux capacitor" />
-			<text id="loading_text_9" name="Tinker items" />
-			<text id="loading_text_default" name="Initialization" />
-			<text id="loading_text_itemXML" name="Load game elements" />
+			<text id="loading_text_1" name="Letar efter en tunnel genom cyberspace" />
+			<text id="loading_text_10" name="Flyttar föremål i världen" />
+			<text id="loading_text_11" name="Målar grafik" />
+			<text id="loading_text_12" name="Färgar knapparna" />
+			<text id="loading_text_13" name="Gömmer påskägg" />
+			<text id="loading_text_14" name="Slår upp användardata" />
+			<text id="loading_text_15" name="Skrämmer iväg insekter" />
+			<text id="loading_text_16" name="Matar programmerarna" />
+			<text id="loading_text_17" name="Experimenterar med klienten" />
+			<text id="loading_text_18" name="Vrider timglaset" />
+			<text id="loading_text_19" name="Kyler systemet" />
+			<text id="loading_text_2" name="Oljar kugghjulen" />
+			<text id="loading_text_20" name="Snart klar" />
+			<text id="loading_text_3" name="Snurrar hamsterhjulet" />
+			<text id="loading_text_4" name="Värmer upp servern" />
+			<text id="loading_text_5" name="Hoppas att allt går bra" />
+			<text id="loading_text_6" name="Ringer skadedjursbekämparen" />
+			<text id="loading_text_7" name="Beräknar komplicerade algoritmer" />
+			<text id="loading_text_8" name="Kalibrerar fluxkompensatorer" />
+			<text id="loading_text_9" name="Skruvar och slipar" />
+			<text id="loading_text_default" name="Initialiserar" />
+			<text id="loading_text_itemXML" name="Laddar spelelement" />
 			<text id="progress_loadfiles" name="Spelgrafik laddas...." />
-			<text id="progress_serverconnection" name="Ansluter till Gameserver...." />
+			<text id="progress_serverconnection" name="Ansluter till spelserver...." />
 		</progressbar>
 		<register>
 			<text id="generic_register_agb_copy" name="Först måste du läsa och acceptera användarvillkoren! Bekräfta med knappen till vänster så kan du fortsätta!" />
@@ -1178,22 +1178,22 @@ Om du har frågor om spärrandet, vänder du dig till supporten." />
 			<text id="generic_register_btn_save" name="Spara" />
 			<text id="generic_register_character" name="Skapa din avatar" />
 			<text id="generic_register_copy_0" name="Registrera utan kostnad nu!" />
-			<text id="generic_register_copy_1" name="Spara dina spelframsteg!" />
+			<text id="generic_register_copy_1" name="Spara dina framsteg!" />
 			<text id="generic_register_emaillong_copy" name="Tyvärr är din e-postadress för lång." />
 			<text id="generic_register_emailwrong_copy" name="E-postadressen du angivit är felaktig." />
 			<text id="generic_register_email_copy" name="Mail-adressen kan inte vara tom eller innehålla specialtecken." />
 			<text id="generic_register_error" name="Registreringen misslyckades" />
 			<text id="generic_register_errormistake" name="Fel" />
-			<text id="generic_register_error_accountalreadyexists" name="En annan spelare är registrerad med den mail-adressen." />
+			<text id="generic_register_error_accountalreadyexists" name="En annan spelare är registrerad med denna mail-adress." />
 			<text id="generic_register_forfree" name="Registrera dig gratis!" />
 			<text id="generic_register_forfree1" name="Gratis!" />
-			<text id="generic_register_letsgo" name="Då kör vi!" />
+			<text id="generic_register_letsgo" name="Nu kör vi!" />
 			<text id="generic_register_namealreadyused" name="Det här namnet är redan taget." />
-			<text id="generic_register_namenotvalid" name="Namnet du angivit är ogiltigt." />
-			<text id="generic_register_passwordshort_copy" name="Ditt valda lösenord är för kort. Det måste innehålla 4 eller fler tecken." />
-			<text id="generic_register_passwordwrong_copy" name="Lösenordet du angivit är inte korrekt." />
+			<text id="generic_register_namenotvalid" name="Namnet du har angivit är ogiltigt." />
+			<text id="generic_register_passwordshort_copy" name="Lösenordet är för kort. Det måste innehålla 4 eller fler tecken." />
+			<text id="generic_register_passwordwrong_copy" name="Lösenordet du har angivit är inte korrekt." />
 			<text id="generic_register_password_copy" name="Ditt lösenord kan inte vara tomt eller innehålla specialtecken." />
-			<text id="generic_register_rememberdata" name="Märk uppgifter" />
+			<text id="generic_register_rememberdata" name="Spara uppgifter" />
 			<text id="generic_register_reward" name="Prenumerera gratis och få {0} {1}!" />
 			<text id="generic_register_subscribe" name="Registrera dig" />
 			<text id="generic_register_success" name="Din registrering lyckades." />
@@ -1201,18 +1201,18 @@ Om du har frågor om spärrandet, vänder du dig till supporten." />
 			<text id="generic_register_unlock" name="Lås upp den här funktionen!" />
 		</register>
 		<report>
-			<text id="generic_report_muted_badword1_copy" name="Var god kontrollera ditt sätt att uttrycka dig. Annars kommer du blockas från chat-funktionen, eller så blir ditt konto tillfälligt avstängt. Anledning: {0}" />
-			<text id="generic_report_muted_badword2_copy" name="Du kan inte använda chat-funktionen innan {0} på grund av upprepad misskötsel. Anledning: {1}" />
-			<text id="generic_report_muted_domain1" name="Var god skriv inga URL:er i chatten!" />
-			<text id="generic_report_muted_reported_copy" name="En spelare har skickat in klagomål riktade mot dig. Din chat-funktion stängs därför av i {0}. Anledning: {1}" />
+			<text id="generic_report_muted_badword1_copy" name="Vänligen kontrollera vad du skriver. Annars blockeras chat-funktionen eller så blir ditt konto tillfälligt avstängd. Anledning: {0}" />
+			<text id="generic_report_muted_badword2_copy" name="Du kan inte använda chat-funktionen innan {0} på grund av upprepad missbruk. Anledning: {1}" />
+			<text id="generic_report_muted_domain1" name="Vänligen skriv inga URL:er i chatten!" />
+			<text id="generic_report_muted_reported_copy" name="En spelare har skickat in klagomål riktade mot dig. Därför stängs chat-funktion av i {0}. Anledning: {1}" />
 			<text id="generic_report_player_copy" name="Vill du verkligen rapportera spelaren {0}?\\n Varning! Missbruk av den här funktionen resulterar i kontoavstängning." />
 			<text id="generic_report_player_reason_0" name="Förolämpning" />
-			<text id="generic_report_player_reason_1" name="sexuella trakasserier" />
-			<text id="generic_report_player_reason_2" name="rasistisk anmärkning" />
+			<text id="generic_report_player_reason_1" name="Sexuella trakasserier" />
+			<text id="generic_report_player_reason_2" name="Rasistiska kommentarer" />
 			<text id="generic_report_player_reason_3" name="Hot/utpressning" />
-			<text id="generic_report_player_reason_title" name="Anledning för rapporterande" />
+			<text id="generic_report_player_reason_title" name="Anledning för rapportering" />
 			<text id="generic_report_player_title" name="Rapportera spelare?" />
-			<text id="generic_report_reported_copy" name="Du har blivit rapporterad till administrationen av en annan spelare. Anledning: {0}" />
+			<text id="generic_report_reported_copy" name="Du har blivit rapporterad av en annan spelare. Anledning: {0}" />
 		</report>
 		<worlds>
 			<text id="generic_connect" name="Anslut" />
